@@ -1,13 +1,16 @@
   
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|  
-|   STUDENT  NAME       `|`ROLL  NO`|`        SRN       `|`       YOUTUBE  LINK                              `|` COMPONENTS  USED `|`  SUMMERRY             
+|   STUDENT  NAME         `|`ROLL  NO`|`        SRN       `|`       YOUTUBE  LINK                              `|` COMPONENTS  USED `|`  SUMMERRY             
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|   
-|`  DHARMAGOUDA H PATIL `|`  426   `|`  01FE23BME096    `|`  https://youtu.be/8WKVKcXWaTk?si=oWYOHzHjVsfU1L- `|`                    `|`                 |
+|`  DHARMAGOUDA H PATIL `|`  426   `|`  01FE23BME096    `|`  https://youtu.be/8WKVKcXWaTk?si=oWYOHzHjVsfU1L- d
+                                                                                                                
 
 
+   
 
-
-|`  DEEPA B GANDOSHI    `|`    447 `|`  01FE23BCV067    `|`                                                   `|`                    `|`            `|   
+|`  DEEPA B GANDOSHI    `|`    447 `|`  01FE23BCV067    `|`  https://youtu.be/u6v0F1iL7SQ?si=Yt0O66x8lCm5VOc3                                                
+                                                                                                               |`                 `|    
+                `                                                                                                                                                 
 
 
 
