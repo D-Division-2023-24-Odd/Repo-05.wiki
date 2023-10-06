@@ -1,8 +1,8 @@
   
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|  
 |   STUDENT  NAME         `|`ROLL  NO`|`        SRN       `|`       YOUTUBE  LINK                              `|` COMPONENTS  USED `|`  SUMMERRY             
-|--------------------------|----------|--------------------|----------------------------------------------------|--------------------|--------------------|   
-|`  DHARMAGOUDA H PATIL `|`  426   `|`  01FE23BME096    `|`  https://youtu.be/8WKVKcXWaTk?si=oWYOHzHjVsfU1L- d   ARDUINO
+|--------------------------|----------|--------------------|----------------------------------------------------|--------------------|-------------------   
+|`  DHARMAGOUDA H PATIL    |  426     |    01FE23BME096    |  https://youtu.be/8WKVKcXWaTk?si=oWYOHzHjVsfU1L- d |     ARDUINO        |
                                                              https://youtu.be/_GHsyB4m2sI?feature=shared                                                      
                                                              https://youtu.be/sepeXYHvEK0?feature=shared
                                                              https://youtu.be/Hv0c_LizGaA?feature=shared
