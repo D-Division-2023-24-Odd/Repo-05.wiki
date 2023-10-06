@@ -3,9 +3,9 @@
 |   STUDENT  NAME         `|`ROLL  NO`|`        SRN       `|`       YOUTUBE  LINK                              `|` COMPONENTS  USED `|`  SUMMERRY             
 |--------------------------|----------|--------------------|----------------------------------------------------|--------------------|-------------------   
 |`  DHARMAGOUDA H PATIL    |  426     |    01FE23BME096    |  https://youtu.be/8WKVKcXWaTk?si=oWYOHzHjVsfU1L- d |     ARDUINO        |                                           
-|                          |          |                    |  https://youtu.be/OuAEhY2_NFQ?feature=shared       |                    |                  |                                     |                          |          |                    |  https://youtu.be/an5h_Q27R6U?feature=shared       |                    |                  |                                                                                                            
-
-
+|                          |          |                    |  https://youtu.be/OuAEhY2_NFQ?feature=shared       |                    |                                                      |                          |          |                    |  https://youtu.be/an5h_Q27R6U?feature=shared       |                    |                                                                                                                             
+|                          |          |                    |  https://youtu.be/an5h_Q27R6U?feature=shared       |                    |                 
+|                          |          |                    |                                                    |                    |              
    
 |`  DEEPA B GANDOSHI    `|`    447 `|`  01FE23BCV067    `|`  https://youtu.be/u6v0F1iL7SQ?si=Yt0O66x8lCm5VOc3                                                
                                                              https://youtu.be/8WKVKcXWaTk?si=oWYOHzHjVsfU1L-p                                           |`                 `|                                        https://youtu.be/an5h_Q27R6U?feature=shared
