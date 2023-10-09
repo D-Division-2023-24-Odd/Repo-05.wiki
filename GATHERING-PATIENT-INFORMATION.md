@@ -13,15 +13,10 @@
 |                          |          |                    | https://youtu.be/_GHsyB4m2s                        |                    |
 |  CHINNAMMA HANDI         |  464     |  01FE23BCV084      | https://youtu.be/_GHsyB4m2sI?si=SYTwVwH4p9Iux_P2   |                    |
 |                          |          |                    |  https://youtu.be/an5h_Q27R6U?si=wVUhcXDPQxR8t1A9  |                    |                                                           |                          |          |                    |  https://youtu.be/sepeXYHvEK0?si=2ZTqQZJujfNk7qPn  |                    |                           
-|                          |          |                    | https://youtu.be/8WKVKcXWaTk                       |                    |                                         
+|                          |          |                    | https://youtu.be/8WKVKcXWaTk                       |                    |                                       
+|                          |          |                    |  https://youtu.be/_GHsyB4m2s                       |                    |
 
-
-                                                               
-                                                              
-
-
-
-|`  MAHESH B LOKAPUR    `|`    434 `|`  01FE23BME104    `|`  https://youtube.com/shorts/kmSs65P4wys?feature=shared`|`                    `|`              `|   
+|`  MAHESH B LOKAPUR      `|`    434 `|`  01FE23BME104     |https://youtube.com/shorts/kmSs65P4wys?feature=shared|                   `|`              `|   
                                                             https://youtube.com/shorts/02AgAMNHT1U?feature=shared       
        
                                                             https://youtu.be/1WpisLHjdFo?si=ksy8ixy4GtiX3hFP  
