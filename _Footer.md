@@ -1,0 +1,29 @@
+GENERATED CONCEPTS:
+DESIGN 1:
+
+
+
+
+
+
+
+DESIGN 2:
+
+
+
+
+
+
+
+DESIGN 3:
+
+
+
+
+
+
+
+DESIGN 4:
+
+
+
