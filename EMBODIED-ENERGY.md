@@ -1,4 +1,4 @@
----------------------------------------------------------------------------------------------------------------------------------------------------------| CONSUMABLES |LENGTH |  WIDTH  |THICKNESS |VOLUME     |WEIGHT    |QUANTITY |WEIGHT(Mg/m3) |UNIT EMBODIED ENERGY(Mj/kg) |TOTAL EMBODIED ENERGY(Mj)|
+| CONSUMABLES |LENGTH |  WIDTH  |THICKNESS |VOLUME     |WEIGHT    |QUANTITY |WEIGHT(Mg/m3) |UNIT EMBODIED ENERGY(Mj/kg) |TOTAL EMBODIED ENERGY(Mj)|
 |Acrylic      | 0.4   |0.2      |          |0.00048    | 0.576    |1        |0.576         | 117                        |67.392                   |           
 |Sheet        |       |         |          |           |          |         |              |                            |                         |           |             |       |         |          |           |          |         |              |                            |                         | 
 |Foam Sheet   | 0.4   |0.2      |0.006     |0.00048    |          |  1      |0.576         | 85                         |48.96                    |
@@ -11,49 +11,7 @@
 |             |       |         |          |           |0.0002    |  2      | 0.00004/0.104|  153                       |15.91812                 |                                 |             |       |         |          |           |          |         |              |                            |                         |
 |Iron Ore     |       |         |          |           |      0.1 |   4     |  0.4         |  153                       | 64.872                  |                        |             |       |         |          |           |          |         |              |                            |                         |
 |             |       |         |          |           | 0.012    |    2    | 0.024/0.52804|  153                       |                         |
-|                                                      
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
+
 
 
 
