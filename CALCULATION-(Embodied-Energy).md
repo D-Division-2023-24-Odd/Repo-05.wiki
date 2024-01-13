@@ -8,7 +8,7 @@ CALCULATIONS/-
 | 2.Foam sheet     | Plywood   |(85-10.4)/85*100    | 50.54                  |
 |                  |           | =87.76             |                        |
 |                  |           |                    |                        |
-| 3.Nylon rod      |Recycled   | (85-53.7/)85*100   |                        |
+| 3.Nylon rod      |Recycled   | (85-53.7/)85*100   |    0.04121             |
 |                  |polyester  |  =36.82            |                        | 
 |                  |           |                    |                        |
 | 4.Aluminium      | Steel     |(205-24.4)/205*100  |14.314                  |  
@@ -17,4 +17,4 @@ CALCULATIONS/-
 | 5.Iron ore       |Bamboo     |(153-6)/153*100     |50.72                   | 
 |                  |           | =96.07             |                        |
 ------------------------------------------------------------------------------
-=>Total % of Embodied Energy saved=
+=>Total Embodied Energy saved=169.01021
