@@ -18,4 +18,5 @@ CALCULATIONS/-
 |                  |           | =96.07             |                        |
 ------------------------------------------------------------------------------
 =>Total Embodied Energy saved=169.01021
+
 =>Total % of Embodied Energy saved=62.79
